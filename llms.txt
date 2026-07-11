@@ -1,6 +1,6 @@
 Finance Broker Perth
-construction loans perth - Construction Loans Perth: plain English planning notes before you compare options. Compare options, costs and what to expect before you commit.
+construction loans perth - Construction Loans Perth: Managing progress payments and fixed-price contracts for new builds. Compare options, costs, timing and practical checks before you commit.
 
 Location: Australia
-Site: https://construction-loans-perth-perthhomeloanbroker-150.vercel.app/
+Site: https://s3.ap-southeast-2.amazonaws.com/perthhomeloanbroker-150/construction-loans-perth.html
 

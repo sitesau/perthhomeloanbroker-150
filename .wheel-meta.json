@@ -1,12 +1,13 @@
 {
   "wheel_id": 49,
+  "structure": "umbrella",
   "slug": "perthhomeloanbroker-150",
-  "project": "construction-loans-perth-perthhomeloanbroker-150",
+  "project": "construction-loans-perth-p-150",
   "parent_t1_ref": "perthhomeloanbroker-002",
   "node_role": "buffer",
   "money_target": "perthhomeloanbroker.com.au",
   "primary_kw": "construction loans perth",
-  "intended_url": "https://construction-loans-perth-perthhomeloanbroker-150.vercel.app/",
+  "intended_url": "https://construction-loans-perth-p-150.s3.ap-southeast-2.amazonaws.com/index.html",
   "links": [
     {
       "target_url": "https://storage.googleapis.com/perthhomeloanbroker-002/construction-loans-perth.html",
